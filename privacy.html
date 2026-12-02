@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kebijakan Privasi · Project Manager</title>
+  <link rel="icon" href="icons/icon-192.png">
+  <style>
+    :root { --bg: #F3F3F3; --card: #FFFFFF; --text: #1A1A1A; --muted: #595959; --border: #DEDEDE; --accent: #005FB8; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #202020; --card: #2D2D2D; --text: #FFFFFF; --muted: #C8C8C8; --border: #3A3A3A; --accent: #60CDFF; }
+    }
+    html, body { margin: 0; background: var(--bg); color: var(--text); }
+    body { font: 16px/1.6 "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; }
+    main { max-width: 720px; margin: 0 auto; padding: 32px 16px 56px; }
+    article { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 24px clamp(16px, 4vw, 32px); }
+    h1 { font-size: 1.6rem; margin: 0 0 4px; }
+    h2 { font-size: 1.1rem; margin: 28px 0 6px; }
+    p, li { color: var(--text); }
+    .muted { color: var(--muted); font-size: .9rem; margin: 0; }
+    a { color: var(--accent); }
+    code { font-size: .92em; }
+  </style>
+</head>
+<body>
+<main>
+  <article>
+    <h1>Kebijakan Privasi</h1>
+    <p class="muted">Project Manager — dulu bernama Task Manager (aplikasi Windows dan versi HP) · berlaku sejak 28 November 2026</p>
+
+    <h2>Ringkasnya</h2>
+    <p>Data pekerjaan Anda hanya disimpan di perangkat Anda dan, bila Anda menghubungkannya, di Google Drive
+      milik Anda sendiri. Pembuat aplikasi tidak memiliki server dan tidak menerima, melihat, atau menyimpan
+      data Anda.</p>
+
+    <h2>Data yang disimpan</h2>
+    <ul>
+      <li>Daftar pekerjaan, catatan, sub pekerjaan, jadwal, dan catatan pembayaran yang Anda ketik.</li>
+      <li>Di Windows: di folder <code>%APPDATA%\TaskManager</code>. Di HP: di penyimpanan browser perangkat.</li>
+      <li>Lokasi file/folder yang Anda tautkan hanya dicatat jalurnya; isi file tidak dibaca atau diunggah.</li>
+    </ul>
+
+    <h2>Google Drive (opsional)</h2>
+    <ul>
+      <li>Bila Anda menekan <b>Hubungkan</b>, aplikasi meminta izin <code>drive.file</code>: aplikasi hanya dapat
+        membuat dan membuka file yang ia buat sendiri, yaitu folder <b>Task Manager</b> berisi
+        <code>tasks.json</code>. Aplikasi tidak dapat melihat file Drive Anda yang lain.</li>
+      <li>Alamat email akun Google hanya dipakai untuk menampilkan akun yang terhubung.</li>
+      <li>Data dikirim langsung antara perangkat Anda dan Google, tidak melalui server lain.</li>
+      <li>Izin login di Windows disimpan terenkripsi untuk akun Windows Anda; di HP, izin berlaku sementara
+        di browser.</li>
+      <li>Penggunaan data dari Google API mengikuti
+        <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data
+        Policy</a>, termasuk ketentuan Limited Use.</li>
+    </ul>
+
+    <h2>Berbagi data</h2>
+    <p>Data tidak dijual, tidak dibagikan ke pihak ketiga, tidak dipakai untuk iklan, dan tidak dianalisis.</p>
+
+    <h2>Menghapus data dan mencabut izin</h2>
+    <ul>
+      <li>Putuskan sinkron di Pengaturan (Windows) atau menu Akun (HP).</li>
+      <li>Cabut izin kapan saja di <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+      <li>Hapus folder <b>Task Manager</b> di Google Drive Anda dan folder data di perangkat untuk menghapus
+        semua data.</li>
+    </ul>
+
+    <h2>Kontak</h2>
+    <p>Pertanyaan tentang privasi dapat diajukan lewat halaman
+      <a href="https://github.com/Adiuta/Adiuta-Task-Manager-Releases/issues">Issues</a> di GitHub.</p>
+  </article>
+</main>
+</body>
+</html>
